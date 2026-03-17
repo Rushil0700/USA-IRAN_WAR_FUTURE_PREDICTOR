@@ -52,10 +52,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 🌐 Live Demo
-
-[crisis-intel.streamlit.app](https://crisis-intel.streamlit.app)
-
 ## ⚠️ Disclaimer
 
 Educational and portfolio project. All ML predictions are analytical
