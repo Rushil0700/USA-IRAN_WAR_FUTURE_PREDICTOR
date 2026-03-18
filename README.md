@@ -51,6 +51,7 @@ cd crisis-intel
 pip install -r requirements.txt
 streamlit run app.py
 ```
+## Live Link https://usa-iranwarfuturepredictor.streamlit.app
 
 ## ⚠️ Disclaimer
 
